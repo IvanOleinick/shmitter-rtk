@@ -1,12 +1,17 @@
-# React + Vite
+# React Redux Profile
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This React exercise shows how several components respond to the same Redux state. Changing an avatar updates every place that displays it.
 
-Currently, two official plugins are available:
+- Click the avatar to enter an image URL, or right-click it to edit the display name.
+- Click **Followers** or **Following** to increase the counter. Right-click to decrease it. Both counters stop at zero.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The [root reducer](src/reducers/rootReducer.js) combines the profile and counter state.
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+With Node.js 22.20 and npm, run these commands from the project root and open the local URL printed by Vite.
+
+```sh
+npm ci
+npm run dev
+```
